@@ -6,10 +6,6 @@
 
 NOTE: Be sure to have kernel headers installed !
 
-Clone project:
-git clone git://gitorious.org/dm_relay/dm_relay.git dm_relay
-cd dm_relay
-
 Build:
 cd kernel
 make

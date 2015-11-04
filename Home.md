@@ -1,5 +1,6 @@
-Arch -> http://canbus.pl/stuff/dm-relay.png
-How to build
+####Arch
+http://canbus.pl/stuff/dm-relay.png
+####How to build
 
 NOTE: Be sure to have kernel headers installed !
 
@@ -29,7 +30,7 @@ echo "0 blockdev --getsize $1 relay $1 10000 6000" | dmsetup create relaydisk
 mount the newly created disk on your favourite place and have fun :)
 mount /dev/mapper/relaydisk /mnt
 
-Usage:
+####Usage:
 ./setup /dev/disk/by-uuid/12345678
 NOTE: It's important to setup the disk with UUID name.
 Test

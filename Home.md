@@ -33,7 +33,7 @@ mount the newly created disk on your favourite place and have fun :)
 
 ####How to use
 
-./setup /dev/disk/by-uuid/12345678
+`./setup /dev/disk/by-uuid/12345678`
 
 NOTE: It's important to setup the disk with UUID name.
 

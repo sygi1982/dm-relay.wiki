@@ -31,7 +31,7 @@ create an "relaydisk" that will go to sleep after 10s of inactivity and will be 
 mount the newly created disk on your favourite place and have fun :)
 * `mount /dev/mapper/relaydisk /mnt`
 
-####How to run
+####How to use
 
 ./setup /dev/disk/by-uuid/12345678
 

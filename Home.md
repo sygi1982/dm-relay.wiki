@@ -6,10 +6,9 @@
 
 NOTE: Be sure to have kernel headers installed !
 
-**Build**:
 * `cd kernel`, `make`
 
-**Setup**:
+####How to setup
 
 Simple setup/batch script has been created -> setup.sh.
 It shows how to deal with this driver (showing only important lines).
@@ -32,13 +31,11 @@ create an "relaydisk" that will go to sleep after 10s of inactivity and will be 
 mount the newly created disk on your favourite place and have fun :)
 * `mount /dev/mapper/relaydisk /mnt`
 
-####Usage
+####How to run
 
 ./setup /dev/disk/by-uuid/12345678
 
 NOTE: It's important to setup the disk with UUID name.
-
-**Test**:
 
 For x86 PC host, a "beep" sound can be heard when the device is(should be) put to sleep/woken up.
 
